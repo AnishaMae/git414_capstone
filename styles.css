@@ -649,9 +649,6 @@
         background: white;
     }
 
-    .project-card__preview {
-        display: column;
-    }
 
     .button {
         padding: 0;
